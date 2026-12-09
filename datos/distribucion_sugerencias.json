@@ -1,0 +1,15 @@
+{
+  "probabilidad_k_sugerencias": [
+    0.738151,
+    0.219611,
+    0.039175,
+    0.003063
+  ],
+  "techo_productos_por_pedido": 0.307149,
+  "pedidos_con_sugerencia": 0.261849,
+  "por_producto_recomendado": {
+    "Banana": 0.109485,
+    "Bag of Organic Bananas": 0.165565,
+    "Organic Strawberries": 0.032099
+  }
+}

@@ -1,0 +1,716 @@
+[
+  {
+    "id": 24852,
+    "nombre": "Banana",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.146993
+  },
+  {
+    "id": 13176,
+    "nombre": "Bag of Organic Bananas",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.11803
+  },
+  {
+    "id": 21137,
+    "nombre": "Organic Strawberries",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.082331
+  },
+  {
+    "id": 21903,
+    "nombre": "Organic Baby Spinach",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.075251
+  },
+  {
+    "id": 47209,
+    "nombre": "Organic Hass Avocado",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.066436
+  },
+  {
+    "id": 47766,
+    "nombre": "Organic Avocado",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.054999
+  },
+  {
+    "id": 47626,
+    "nombre": "Large Lemon",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.047485
+  },
+  {
+    "id": 16797,
+    "nombre": "Strawberries",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.044466
+  },
+  {
+    "id": 26209,
+    "nombre": "Limes",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.043743
+  },
+  {
+    "id": 27845,
+    "nombre": "Organic Whole Milk",
+    "pasillo": "milk",
+    "departamento": "dairy eggs",
+    "soporte": 0.042896
+  },
+  {
+    "id": 27966,
+    "nombre": "Organic Raspberries",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.042632
+  },
+  {
+    "id": 22935,
+    "nombre": "Organic Yellow Onion",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.035282
+  },
+  {
+    "id": 24964,
+    "nombre": "Organic Garlic",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.034147
+  },
+  {
+    "id": 45007,
+    "nombre": "Organic Zucchini",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.032606
+  },
+  {
+    "id": 39275,
+    "nombre": "Organic Blueberries",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.031124
+  },
+  {
+    "id": 49683,
+    "nombre": "Cucumber Kirby",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.03027
+  },
+  {
+    "id": 28204,
+    "nombre": "Organic Fuji Apple",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.02788
+  },
+  {
+    "id": 5876,
+    "nombre": "Organic Lemon",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.027294
+  },
+  {
+    "id": 8277,
+    "nombre": "Apple Honeycrisp Organic",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.026446
+  },
+  {
+    "id": 40706,
+    "nombre": "Organic Grape Tomatoes",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.026208
+  },
+  {
+    "id": 4920,
+    "nombre": "Seedless Red Grapes",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.025721
+  },
+  {
+    "id": 30391,
+    "nombre": "Organic Cucumber",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.025006
+  },
+  {
+    "id": 45066,
+    "nombre": "Honeycrisp Apple",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.024812
+  },
+  {
+    "id": 42265,
+    "nombre": "Organic Baby Carrots",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.023919
+  },
+  {
+    "id": 49235,
+    "nombre": "Organic Half & Half",
+    "pasillo": "cream",
+    "departamento": "dairy eggs",
+    "soporte": 0.023752
+  },
+  {
+    "id": 44632,
+    "nombre": "Sparkling Water Grapefruit",
+    "pasillo": "water seltzer sparkling water",
+    "departamento": "beverages",
+    "soporte": 0.023605
+  },
+  {
+    "id": 19057,
+    "nombre": "Organic Large Extra Fancy Fuji Apple",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.02338
+  },
+  {
+    "id": 4605,
+    "nombre": "Yellow Onions",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.022759
+  },
+  {
+    "id": 37646,
+    "nombre": "Organic Gala Apples",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.022659
+  },
+  {
+    "id": 21616,
+    "nombre": "Organic Baby Arugula",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.022654
+  },
+  {
+    "id": 17794,
+    "nombre": "Carrots",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.022625
+  },
+  {
+    "id": 27104,
+    "nombre": "Fresh Cauliflower",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.022267
+  },
+  {
+    "id": 30489,
+    "nombre": "Original Hummus",
+    "pasillo": "fresh dips tapenades",
+    "departamento": "deli",
+    "soporte": 0.022183
+  },
+  {
+    "id": 31717,
+    "nombre": "Organic Cilantro",
+    "pasillo": "fresh herbs",
+    "departamento": "produce",
+    "soporte": 0.021626
+  },
+  {
+    "id": 27086,
+    "nombre": "Half & Half",
+    "pasillo": "cream",
+    "departamento": "dairy eggs",
+    "soporte": 0.02153
+  },
+  {
+    "id": 44359,
+    "nombre": "Organic Small Bunch Celery",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.02118
+  },
+  {
+    "id": 28985,
+    "nombre": "Michigan Organic Kale",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.02098
+  },
+  {
+    "id": 46979,
+    "nombre": "Asparagus",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.020929
+  },
+  {
+    "id": 8518,
+    "nombre": "Organic Red Onion",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.020836
+  },
+  {
+    "id": 41950,
+    "nombre": "Organic Tomato Cluster",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.019997
+  },
+  {
+    "id": 26604,
+    "nombre": "Organic Blackberries",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.019206
+  },
+  {
+    "id": 5077,
+    "nombre": "100% Whole Wheat Bread",
+    "pasillo": "bread",
+    "departamento": "bakery",
+    "soporte": 0.018917
+  },
+  {
+    "id": 34126,
+    "nombre": "Organic Italian Parsley Bunch",
+    "pasillo": "fresh herbs",
+    "departamento": "produce",
+    "soporte": 0.018856
+  },
+  {
+    "id": 22035,
+    "nombre": "Organic Whole String Cheese",
+    "pasillo": "packaged cheese",
+    "departamento": "dairy eggs",
+    "soporte": 0.018562
+  },
+  {
+    "id": 39877,
+    "nombre": "Organic Granny Smith Apple",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.018283
+  },
+  {
+    "id": 35951,
+    "nombre": "Organic Unsweetened Almond Milk",
+    "pasillo": "soy lactosefree",
+    "departamento": "dairy eggs",
+    "soporte": 0.018008
+  },
+  {
+    "id": 43352,
+    "nombre": "Raspberries",
+    "pasillo": "packaged produce",
+    "departamento": "produce",
+    "soporte": 0.017929
+  },
+  {
+    "id": 10749,
+    "nombre": "Organic Red Bell Pepper",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.017881
+  },
+  {
+    "id": 19660,
+    "nombre": "Spring Water",
+    "pasillo": "water seltzer sparkling water",
+    "departamento": "beverages",
+    "soporte": 0.017446
+  },
+  {
+    "id": 9076,
+    "nombre": "Blueberries",
+    "pasillo": "frozen produce",
+    "departamento": "frozen",
+    "soporte": 0.017402
+  },
+  {
+    "id": 21938,
+    "nombre": "Green Bell Pepper",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.017259
+  },
+  {
+    "id": 43961,
+    "nombre": "Organic Peeled Whole Baby Carrots",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.017223
+  },
+  {
+    "id": 24184,
+    "nombre": "Red Peppers",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.017195
+  },
+  {
+    "id": 34969,
+    "nombre": "Red Vine Tomato",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.016924
+  },
+  {
+    "id": 46667,
+    "nombre": "Organic Ginger Root",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.016202
+  },
+  {
+    "id": 48679,
+    "nombre": "Organic Garnet Sweet Potato (Yam)",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.016156
+  },
+  {
+    "id": 25890,
+    "nombre": "Boneless Skinless Chicken Breasts",
+    "pasillo": "packaged poultry",
+    "departamento": "meat seafood",
+    "soporte": 0.01564
+  },
+  {
+    "id": 31506,
+    "nombre": "Extra Virgin Olive Oil",
+    "pasillo": "oils vinegars",
+    "departamento": "pantry",
+    "soporte": 0.015632
+  },
+  {
+    "id": 12341,
+    "nombre": "Hass Avocados",
+    "pasillo": "packaged produce",
+    "departamento": "produce",
+    "soporte": 0.015621
+  },
+  {
+    "id": 39928,
+    "nombre": "Organic Kiwi",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.015597
+  },
+  {
+    "id": 24838,
+    "nombre": "Unsweetened Almondmilk",
+    "pasillo": "soy lactosefree",
+    "departamento": "dairy eggs",
+    "soporte": 0.015419
+  },
+  {
+    "id": 5450,
+    "nombre": "Small Hass Avocado",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.015248
+  },
+  {
+    "id": 22825,
+    "nombre": "Organic D'Anjou Pears",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.015215
+  },
+  {
+    "id": 5785,
+    "nombre": "Organic Reduced Fat 2% Milk",
+    "pasillo": "milk",
+    "departamento": "dairy eggs",
+    "soporte": 0.014881
+  },
+  {
+    "id": 35221,
+    "nombre": "Lime Sparkling Water",
+    "pasillo": "water seltzer sparkling water",
+    "departamento": "beverages",
+    "soporte": 0.014478
+  },
+  {
+    "id": 28842,
+    "nombre": "Bunched Cilantro",
+    "pasillo": "fresh herbs",
+    "departamento": "produce",
+    "soporte": 0.014162
+  },
+  {
+    "id": 33731,
+    "nombre": "Grated Parmesan",
+    "pasillo": "packaged cheese",
+    "departamento": "dairy eggs",
+    "soporte": 0.014071
+  },
+  {
+    "id": 27521,
+    "nombre": "Organic Lacinato (Dinosaur) Kale",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.013396
+  },
+  {
+    "id": 44142,
+    "nombre": "Red Onion",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.013378
+  },
+  {
+    "id": 33198,
+    "nombre": "Sparkling Natural Mineral Water",
+    "pasillo": "water seltzer sparkling water",
+    "departamento": "beverages",
+    "soporte": 0.013355
+  },
+  {
+    "id": 8174,
+    "nombre": "Organic Navel Orange",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.013289
+  },
+  {
+    "id": 20114,
+    "nombre": "Jalapeno Peppers",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.013239
+  },
+  {
+    "id": 8424,
+    "nombre": "Broccoli Crown",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.013078
+  },
+  {
+    "id": 27344,
+    "nombre": "Uncured Genoa Salami",
+    "pasillo": "lunch meat",
+    "departamento": "deli",
+    "soporte": 0.0129
+  },
+  {
+    "id": 11520,
+    "nombre": "Large Alfresco Eggs",
+    "pasillo": "eggs",
+    "departamento": "dairy eggs",
+    "soporte": 0.012559
+  },
+  {
+    "id": 29487,
+    "nombre": "Roma Tomato",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.012508
+  },
+  {
+    "id": 18465,
+    "nombre": "Organic Grade A Free Range Large Brown Eggs",
+    "pasillo": "eggs",
+    "departamento": "dairy eggs",
+    "soporte": 0.012456
+  },
+  {
+    "id": 28199,
+    "nombre": "Clementines, Bag",
+    "pasillo": "packaged vegetables fruits",
+    "departamento": "produce",
+    "soporte": 0.012388
+  },
+  {
+    "id": 15290,
+    "nombre": "Orange Bell Pepper",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.01219
+  },
+  {
+    "id": 46906,
+    "nombre": "Grape White/Green Seedless",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.012122
+  },
+  {
+    "id": 9839,
+    "nombre": "Organic Broccoli",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.012044
+  },
+  {
+    "id": 27156,
+    "nombre": "Organic Black Beans",
+    "pasillo": "canned meals beans",
+    "departamento": "canned goods",
+    "soporte": 0.01182
+  },
+  {
+    "id": 3957,
+    "nombre": "100% Raw Coconut Water",
+    "pasillo": "refrigerated",
+    "departamento": "beverages",
+    "soporte": 0.011812
+  },
+  {
+    "id": 43122,
+    "nombre": "Organic Bartlett Pear",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.011729
+  },
+  {
+    "id": 23909,
+    "nombre": "2% Reduced Fat Milk",
+    "pasillo": "milk",
+    "departamento": "dairy eggs",
+    "soporte": 0.011537
+  },
+  {
+    "id": 34358,
+    "nombre": "Garlic",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.01139
+  },
+  {
+    "id": 4799,
+    "nombre": "Shredded Parmesan",
+    "pasillo": "packaged cheese",
+    "departamento": "dairy eggs",
+    "soporte": 0.011311
+  },
+  {
+    "id": 9387,
+    "nombre": "Granny Smith Apples",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.011256
+  },
+  {
+    "id": 16759,
+    "nombre": "Organic Carrot Bunch",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.011142
+  },
+  {
+    "id": 196,
+    "nombre": "Soda",
+    "pasillo": "soft drinks",
+    "departamento": "beverages",
+    "soporte": 0.011133
+  },
+  {
+    "id": 42736,
+    "nombre": "Unsalted Butter",
+    "pasillo": "butter",
+    "departamento": "dairy eggs",
+    "soporte": 0.011094
+  },
+  {
+    "id": 38689,
+    "nombre": "Organic Reduced Fat Milk",
+    "pasillo": "milk",
+    "departamento": "dairy eggs",
+    "soporte": 0.011093
+  },
+  {
+    "id": 4210,
+    "nombre": "Whole Milk",
+    "pasillo": "milk",
+    "departamento": "dairy eggs",
+    "soporte": 0.011084
+  },
+  {
+    "id": 41787,
+    "nombre": "Bartlett Pears",
+    "pasillo": "fresh fruits",
+    "departamento": "produce",
+    "soporte": 0.011015
+  },
+  {
+    "id": 41220,
+    "nombre": "Organic Romaine Lettuce",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.010848
+  },
+  {
+    "id": 47144,
+    "nombre": "Unsweetened Original Almond Breeze Almond Milk",
+    "pasillo": "soy lactosefree",
+    "departamento": "dairy eggs",
+    "soporte": 0.010757
+  },
+  {
+    "id": 7781,
+    "nombre": "Organic Sticks Low Moisture Part Skim Mozzarella String Cheese",
+    "pasillo": "packaged cheese",
+    "departamento": "dairy eggs",
+    "soporte": 0.010641
+  },
+  {
+    "id": 33000,
+    "nombre": "Pure Irish Butter",
+    "pasillo": "butter",
+    "departamento": "dairy eggs",
+    "soporte": 0.010547
+  },
+  {
+    "id": 20995,
+    "nombre": "Organic Broccoli Florets",
+    "pasillo": "frozen produce",
+    "departamento": "frozen",
+    "soporte": 0.01023
+  },
+  {
+    "id": 21709,
+    "nombre": "Sparkling Lemon Water",
+    "pasillo": "water seltzer sparkling water",
+    "departamento": "beverages",
+    "soporte": 0.010199
+  },
+  {
+    "id": 19678,
+    "nombre": "Organic Russet Potato",
+    "pasillo": "fresh vegetables",
+    "departamento": "produce",
+    "soporte": 0.01012
+  },
+  {
+    "id": 40604,
+    "nombre": "Feta Cheese Crumbles",
+    "pasillo": "packaged cheese",
+    "departamento": "dairy eggs",
+    "soporte": 0.010063
+  }
+]

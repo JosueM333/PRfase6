@@ -1,0 +1,9 @@
+fecha,usuario,grupo,pedido_id,tipo,regla,producto_id,tamano_canasta
+2026-12-09T05:26:24.954Z,cliente-1042,tratamiento,P-0001,impresion,R6,13176,
+2026-12-09T05:26:34.569Z,cliente-1042,tratamiento,P-0002,impresion,R3,13176,
+2026-12-09T05:26:35.553Z,cliente-1042,tratamiento,P-0003,impresion,R6,13176,
+2026-12-09T05:26:36.305Z,cliente-1042,tratamiento,P-0004,impresion,R9,13176,
+2026-12-09T05:26:47.690Z,cliente-1042,tratamiento,P-0004,impresion,R5,24852,
+2026-12-09T05:26:58.586Z,cliente-1042,tratamiento,P-0007,impresion,R3,13176,
+2026-12-09T05:27:01.274Z,cliente-1042,tratamiento,P-0008,impresion,R3,13176,
+2026-12-09T05:27:03.858Z,cliente-1042,tratamiento,P-0009,impresion,R3,13176,

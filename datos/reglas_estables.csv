@@ -1,0 +1,10 @@
+codigo,antecedente_nombre,consecuente_nombre,soporte,confianza,lift,confianza_train,lift_train,pedidos_objetivo,accion,mostradas_por_1000,antecedente_id,consecuente_id
+R1,Organic Raspberries,Organic Strawberries,0.01078,0.247072,3.000973,0.301118,3.62671,103194,combo,32.1,27966,21137
+R2,Organic Fuji Apple,Banana,0.01042,0.378693,2.576259,0.371508,2.603072,55689,combo,17.32,28204,24852
+R3,Organic Hass Avocado,Bag of Organic Bananas,0.01922,0.29188,2.472945,0.331825,2.81256,151243,combo,42.57,47209,13176
+R4,Organic Raspberries,Bag of Organic Bananas,0.01225,0.295519,2.503775,0.320952,2.7204,96554,combo,30.03,27966,13176
+R5,Organic Avocado,Banana,0.01675,0.301982,2.054395,0.299096,2.095698,123420,combo,36.8,47766,24852
+R6,Organic Strawberries,Bag of Organic Bananas,0.019455,0.232837,1.972702,0.282174,2.391714,203055,sugerencia,49.49,21137,13176
+R7,Strawberries,Banana,0.012765,0.288434,1.962229,0.299969,2.101819,101719,sugerencia,28.31,16797,24852
+R8,Large Lemon,Banana,0.012775,0.26779,1.821783,0.265274,1.858714,111777,sugerencia,27.05,47626,24852
+R9,Organic Baby Spinach,Bag of Organic Bananas,0.015755,0.208217,1.764107,0.228536,1.937082,191549,sugerencia,43.47,21903,13176

@@ -1,0 +1,173 @@
+[
+  {
+    "codigo": "R1",
+    "antecedente": [
+      27966
+    ],
+    "consecuente": [
+      21137
+    ],
+    "antecedente_nombre": "Organic Raspberries",
+    "consecuente_nombre": "Organic Strawberries",
+    "soporte": 0.01078,
+    "confianza": 0.247072,
+    "lift": 3.000973,
+    "confianza_train": 0.301118,
+    "lift_train": 3.62671,
+    "pedidos_objetivo": 103194,
+    "accion": "combo",
+    "mostradas_por_1000": 32.1
+  },
+  {
+    "codigo": "R2",
+    "antecedente": [
+      28204
+    ],
+    "consecuente": [
+      24852
+    ],
+    "antecedente_nombre": "Organic Fuji Apple",
+    "consecuente_nombre": "Banana",
+    "soporte": 0.01042,
+    "confianza": 0.378693,
+    "lift": 2.576259,
+    "confianza_train": 0.371508,
+    "lift_train": 2.603072,
+    "pedidos_objetivo": 55689,
+    "accion": "combo",
+    "mostradas_por_1000": 17.32
+  },
+  {
+    "codigo": "R3",
+    "antecedente": [
+      47209
+    ],
+    "consecuente": [
+      13176
+    ],
+    "antecedente_nombre": "Organic Hass Avocado",
+    "consecuente_nombre": "Bag of Organic Bananas",
+    "soporte": 0.01922,
+    "confianza": 0.29188,
+    "lift": 2.472945,
+    "confianza_train": 0.331825,
+    "lift_train": 2.81256,
+    "pedidos_objetivo": 151243,
+    "accion": "combo",
+    "mostradas_por_1000": 42.57
+  },
+  {
+    "codigo": "R4",
+    "antecedente": [
+      27966
+    ],
+    "consecuente": [
+      13176
+    ],
+    "antecedente_nombre": "Organic Raspberries",
+    "consecuente_nombre": "Bag of Organic Bananas",
+    "soporte": 0.01225,
+    "confianza": 0.295519,
+    "lift": 2.503775,
+    "confianza_train": 0.320952,
+    "lift_train": 2.7204,
+    "pedidos_objetivo": 96554,
+    "accion": "combo",
+    "mostradas_por_1000": 30.03
+  },
+  {
+    "codigo": "R5",
+    "antecedente": [
+      47766
+    ],
+    "consecuente": [
+      24852
+    ],
+    "antecedente_nombre": "Organic Avocado",
+    "consecuente_nombre": "Banana",
+    "soporte": 0.01675,
+    "confianza": 0.301982,
+    "lift": 2.054395,
+    "confianza_train": 0.299096,
+    "lift_train": 2.095698,
+    "pedidos_objetivo": 123420,
+    "accion": "combo",
+    "mostradas_por_1000": 36.8
+  },
+  {
+    "codigo": "R6",
+    "antecedente": [
+      21137
+    ],
+    "consecuente": [
+      13176
+    ],
+    "antecedente_nombre": "Organic Strawberries",
+    "consecuente_nombre": "Bag of Organic Bananas",
+    "soporte": 0.019455,
+    "confianza": 0.232837,
+    "lift": 1.972702,
+    "confianza_train": 0.282174,
+    "lift_train": 2.391714,
+    "pedidos_objetivo": 203055,
+    "accion": "sugerencia",
+    "mostradas_por_1000": 49.49
+  },
+  {
+    "codigo": "R7",
+    "antecedente": [
+      16797
+    ],
+    "consecuente": [
+      24852
+    ],
+    "antecedente_nombre": "Strawberries",
+    "consecuente_nombre": "Banana",
+    "soporte": 0.012765,
+    "confianza": 0.288434,
+    "lift": 1.962229,
+    "confianza_train": 0.299969,
+    "lift_train": 2.101819,
+    "pedidos_objetivo": 101719,
+    "accion": "sugerencia",
+    "mostradas_por_1000": 28.31
+  },
+  {
+    "codigo": "R8",
+    "antecedente": [
+      47626
+    ],
+    "consecuente": [
+      24852
+    ],
+    "antecedente_nombre": "Large Lemon",
+    "consecuente_nombre": "Banana",
+    "soporte": 0.012775,
+    "confianza": 0.26779,
+    "lift": 1.821783,
+    "confianza_train": 0.265274,
+    "lift_train": 1.858714,
+    "pedidos_objetivo": 111777,
+    "accion": "sugerencia",
+    "mostradas_por_1000": 27.05
+  },
+  {
+    "codigo": "R9",
+    "antecedente": [
+      21903
+    ],
+    "consecuente": [
+      13176
+    ],
+    "antecedente_nombre": "Organic Baby Spinach",
+    "consecuente_nombre": "Bag of Organic Bananas",
+    "soporte": 0.015755,
+    "confianza": 0.208217,
+    "lift": 1.764107,
+    "confianza_train": 0.228536,
+    "lift_train": 1.937082,
+    "pedidos_objetivo": 191549,
+    "accion": "sugerencia",
+    "mostradas_por_1000": 43.47
+  }
+]

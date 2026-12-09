@@ -1,0 +1,21 @@
+[
+  {
+    "codigo": "X1",
+    "antecedente": [
+      27845
+    ],
+    "consecuente": [
+      24852
+    ],
+    "antecedente_nombre": "Organic Whole Milk",
+    "consecuente_nombre": "Banana",
+    "soporte": 0.01002,
+    "confianza": 0.229441,
+    "lift": 1.560891,
+    "confianza_train": 0.212714,
+    "lift_train": 1.49044,
+    "pedidos_objetivo": 106264,
+    "accion": "sugerencia",
+    "motivo": "Lift en train de 1,490, por debajo del umbral de 1,5."
+  }
+]

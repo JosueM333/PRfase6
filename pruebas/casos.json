@@ -1,0 +1,344 @@
+[
+ {
+  "nombre": "frambuesas",
+  "carrito": [
+   27966
+  ],
+  "esperado": [
+   13176,
+   21137
+  ],
+  "grupos": {
+   "u-1": "tratamiento",
+   "u-2": "control",
+   "u-3": "control",
+   "cliente-1042": "tratamiento",
+   "María": "tratamiento",
+   "206209": "tratamiento"
+  }
+ },
+ {
+  "nombre": "tres antecedentes",
+  "carrito": [
+   27966,
+   47209,
+   47626
+  ],
+  "esperado": [
+   13176,
+   24852,
+   21137
+  ]
+ },
+ {
+  "nombre": "todo",
+  "carrito": [
+   28204,
+   47766,
+   27966,
+   47209,
+   16797,
+   47626,
+   27966,
+   21137,
+   21903
+  ],
+  "esperado": [
+   24852,
+   13176
+  ]
+ },
+ {
+  "nombre": "ya tiene banana",
+  "carrito": [
+   28204,
+   24852
+  ],
+  "esperado": []
+ },
+ {
+  "nombre": "leche (excluida)",
+  "carrito": [
+   27845
+  ],
+  "esperado": []
+ },
+ {
+  "nombre": "pedido real 0",
+  "carrito": [
+   21137,
+   5077
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 1",
+  "carrito": [
+   27966
+  ],
+  "esperado": [
+   13176,
+   21137
+  ]
+ },
+ {
+  "nombre": "pedido real 2",
+  "carrito": [
+   47766
+  ],
+  "esperado": [
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 3",
+  "carrito": [
+   47209,
+   42265,
+   49235
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 4",
+  "carrito": [
+   28204
+  ],
+  "esperado": [
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 5",
+  "carrito": [
+   16797,
+   27845,
+   25890,
+   18465
+  ],
+  "esperado": [
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 6",
+  "carrito": [
+   47766,
+   24964,
+   39275
+  ],
+  "esperado": [
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 7",
+  "carrito": [
+   21903,
+   27966,
+   39275
+  ],
+  "esperado": [
+   13176,
+   21137
+  ]
+ },
+ {
+  "nombre": "pedido real 8",
+  "carrito": [
+   16797,
+   7781
+  ],
+  "esperado": [
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 9",
+  "carrito": [
+   21137,
+   47209,
+   27845,
+   30391,
+   42265,
+   31506
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 10",
+  "carrito": [
+   21903
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 11",
+  "carrito": [
+   27845,
+   5876
+  ],
+  "esperado": []
+ },
+ {
+  "nombre": "pedido real 12",
+  "carrito": [
+   21137,
+   26209,
+   49683,
+   35951
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 13",
+  "carrito": [
+   21903,
+   47209,
+   49683
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 14",
+  "carrito": [
+   27966,
+   27104,
+   31506
+  ],
+  "esperado": [
+   13176,
+   21137
+  ]
+ },
+ {
+  "nombre": "pedido real 15",
+  "carrito": [
+   21137
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 16",
+  "carrito": [
+   47766
+  ],
+  "esperado": [
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 17",
+  "carrito": [
+   47209,
+   47626,
+   26209,
+   27845,
+   40706,
+   49235,
+   4605,
+   37646,
+   31717,
+   31506,
+   8174,
+   9839,
+   34358
+  ],
+  "esperado": [
+   13176,
+   24852
+  ]
+ },
+ {
+  "nombre": "pedido real 18",
+  "carrito": [
+   21137,
+   28204
+  ],
+  "esperado": [
+   24852,
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 19",
+  "carrito": [
+   49683,
+   35951
+  ],
+  "esperado": []
+ },
+ {
+  "nombre": "pedido real 20",
+  "carrito": [
+   35221,
+   28842
+  ],
+  "esperado": []
+ },
+ {
+  "nombre": "pedido real 21",
+  "carrito": [
+   24852,
+   21137,
+   10749,
+   43961,
+   31506,
+   20114,
+   38689
+  ],
+  "esperado": [
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 22",
+  "carrito": [
+   21137,
+   28204,
+   9076,
+   47144
+  ],
+  "esperado": [
+   24852,
+   13176
+  ]
+ },
+ {
+  "nombre": "pedido real 23",
+  "carrito": [
+   26209,
+   27966,
+   19057,
+   46979
+  ],
+  "esperado": [
+   13176,
+   21137
+  ]
+ },
+ {
+  "nombre": "pedido real 24",
+  "carrito": [
+   39877,
+   19660,
+   33731,
+   33000
+  ],
+  "esperado": []
+ }
+]
