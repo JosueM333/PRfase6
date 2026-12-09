@@ -1,3 +1,2 @@
-numpy
+streamlit>=1.50
 pandas
-scipy

@@ -1,0 +1,4 @@
+# Solo para preparar_datos.py (regenerar datos/ a partir de las salidas de Colab).
+numpy
+pandas
+scipy

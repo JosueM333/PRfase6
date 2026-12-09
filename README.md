@@ -9,7 +9,20 @@ meta de +5 %.
 
 ## Cómo abrirlo
 
-**Opción 1: con servidor (recomendada).** Solo necesita Python 3.9 o superior, sin instalar nada.
+**Opción A: Streamlit (para desplegar en Streamlit Community Cloud).**
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+Para publicarla en [share.streamlit.io](https://share.streamlit.io): *Create app* → elegir este
+repositorio, rama `main` y **Main file path: `streamlit_app.py`**. Streamlit Cloud instala
+`requirements.txt` y toma el tema de `.streamlit/config.toml`. En esta versión el motor corre en
+Python dentro de la app y los eventos del piloto quedan en la sesión; se descargan en CSV desde la
+pestaña Piloto A/B (el disco de Streamlit Cloud no es persistente).
+
+**Opción 1: con servidor propio.** Solo necesita Python 3.9 o superior, sin instalar nada.
 
 ```bash
 python servidor.py
@@ -34,6 +47,10 @@ lógica) y los eventos quedan en la sesión; se pueden descargar en CSV desde la
 
 ```
 instacart-fase6-despliegue/
+├── streamlit_app.py          app de Streamlit (archivo principal para Streamlit Cloud)
+├── .streamlit/config.toml    tema de la app de Streamlit
+├── requirements.txt          dependencias de la app de Streamlit
+├── requirements-datos.txt    dependencias de preparar_datos.py
 ├── servidor.py               API + app web (biblioteca estándar)
 ├── preparar_datos.py         genera datos/ a partir de las salidas de Colab
 ├── motor/
@@ -89,7 +106,7 @@ Después de correr el notebook en Colab, descargar la carpeta con sus salidas
 `matriz_transacciones.npz`) y ejecutar:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-datos.txt
 python preparar_datos.py --entrada ruta/a/Creados
 ```
 
